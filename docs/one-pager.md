@@ -1,7 +1,7 @@
 # 📄 ONE-PAGER — Investor Grade
 ## AGRO PREDICT — Decentralized Agro-Prediction Market
 
-Founder & CEO: **Alferssey Crypto**  
+Founder & CEO: **AL AMEEN MUHAMMAD (ALFERSSEY)**  
 Email: saleematulqalbi674@gmail.com
 
 ---
@@ -81,3 +81,10 @@ Partnerships — 10%
 **Q4:** Scaling + Mobile app  
 
 ---
+
+
+## Current implementation note
+
+APM's current application work is maintained in V4 and is configured around BNB Testnet. The implemented agricultural price-intelligence path uses FAO GIEWS / FPMA observations with FX conversion; BNB/USD pricing is a separate service. The AI Assistant is advisory and does not autonomously resolve markets. Weather-oracle feeds, satellite-data integrations, IPFS/Arweave storage, community governance and live futures-provider trading must be treated as future/proposed capabilities unless separately verified.
+
+Token allocation and vesting figures in this historical one-pager are not a final current tokenomics statement. The project's documentation and contract sources contain conflicting supply/allocation/schedule values; these figures must be reconciled and approved before investor or public reliance.
