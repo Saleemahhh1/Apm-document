@@ -82,3 +82,8 @@ contract LiquidityLocker {
         IERC20(lpToken).transfer(owner, balance);
     }
 }
+
+
+## Contract verification note
+
+The minimum 12-month lock described above is a project policy proposal in this document; it is not a minimum duration enforced by the currently inspected Solidity source. The separate `LiquidityLocker` source records each LP-token lock with its own `unlockAt` timestamp. The owner can create a lock with a future unlock time and withdraw that lock only after its timestamp. The contract does not hard-code a universal 12-month minimum. Verify the exact deployed contract and each on-chain lock record before making a public claim about a specific liquidity lock.
