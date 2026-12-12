@@ -1,83 +1,57 @@
-# 📄 ONE-PAGER — Investor Grade
-## AGRO PREDICT — Decentralized Agro-Prediction Market
+# APM-Agro — Project One-Pager
 
-Founder & CEO: **Alferssey Crypto**  
-Email: saleematulqalbi674@gmail.com
+**Turning Local Insights into Global Intelligence**
 
----
+## What is APM-Agro?
 
-# What is Agro Predict?
+APM-Agro is an agriculture-focused prediction-market platform designed to help users forecast defined agricultural outcomes through blockchain-based participation, traceable information and AI-assisted research.
 
-A decentralized prediction market for forecasting agricultural events:
-- Commodity prices  
-- Weather outcomes  
-- Crop yields  
-- Pest outbreaks  
+## The problem
 
-Users stake **APM tokens** and earn rewards for accurate predictions.
+- Farmers and agricultural businesses face price and seasonal uncertainty.
+- Useful local knowledge is often fragmented.
+- Public commodity information can be difficult to interpret across currencies, regions and observation periods.
+- Users need transparent market rules and a clear explanation of how outcomes are finalized.
 
----
+## The approach
 
-# The Problem  
-- Farmers rely on guesswork  
-- Weather data is unreliable  
-- Commodity prices unpredictable  
-- No incentives for accurate data  
-- Centralized platforms lack transparency  
+- Agriculture-focused prediction markets with on-chain participation records.
+- Agricultural commodity intelligence using attributable FAO GIEWS / FPMA observations where applicable.
+- Transparent FX provenance for converted observations.
+- An AI Assistant that researches and explains evidence for human review.
+- Factory Owner-controlled final resolution and participant self-claims under the deployed contract.
 
----
+## Who may benefit?
 
-# The Solution  
-Agro Predict uses blockchain + oracles for:
-- Decentralized markets  
-- On-chain transparency  
-- Oracle-backed verification  
-- Data credit incentives  
-- Trustless agricultural forecasting  
+- Farmers and producer groups seeking better-informed planning.
+- Agricultural traders and market participants.
+- Agribusiness and agritech organizations.
+- Researchers and ecosystem partners interested in agricultural intelligence.
 
----
+## Governance and trust
 
-# Key Features  
-- Prediction markets  
-- Oracle verification  
-- APM reward system  
-- On-chain transparency  
-- Mobile and Web access  
+AI does not resolve markets. Market creators cannot resolve their own markets. The Factory Owner reviews evidence and is the sole intended final resolver. The actual deployed Factory must be checked to confirm that its bytecode enforces this policy.
 
----
+## Technology
 
-# Use Cases  
-- **Farmers:** planting & yield planning  
-- **Traders:** price forecasting  
-- **Government:** food security insights  
-- **Agritech:** integration via open data  
+The current V4 application uses a React/Vite frontend, an Express/MongoDB backend, EVM wallet integration and BNB Testnet contract configuration. A testnet environment is not a mainnet launch.
 
----
+## Token
 
-# Token Utility  
-- Participation  
-- Staking  
-- Rewards  
-- Governance  
-- Liquidity  
+APM is the project's utility token. Current documented allocation model:
 
----
+| Allocation | Share |
+| --- | ---: |
+| Public Sale / IDO | 20% |
+| Team | 12% |
+| Liquidity | 10% |
+| Treasury | 23% |
+| Ecosystem | 25% |
+| Partnerships | 10% |
+| **Total** | **100%** |
 
-# Token Distribution
+Token utility and vesting must be described according to the actual token and vesting contracts, not assumed from a marketing document.
 
-Public Sale — 20%  
-Ecosystem — 35%  
-Team — 12%  
-Liquidity — 10%  
-Treasury — 13%  
-Partnerships — 10%  
+## Current status
 
----
-
-# Roadmap  
-**Q1:** Smart contracts + testnet  
-**Q2:** Seedify evaluation  
-**Q3:** Mainnet + oracle integration  
-**Q4:** Scaling + Mobile app  
-
----
+The V4 application and its documentation are under active development. Futures markets, provider automation, production AI and any mainnet launch remain subject to separate technical, legal, operational and owner approval gates.
