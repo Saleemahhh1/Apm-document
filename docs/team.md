@@ -1,9 +1,9 @@
 # Team
 
-Agro Predict is driven by a dedicated team of blockchain and agritech professionals.
+Agro Predict is founded and led by the founder listed below. Additional specialist roles are planned as the project grows; do not treat unfilled roles as confirmed team members.
 
 ## Founder & CEO
-**Alferssey Crypto**  
+**AL AMEEN MUHAMMAD (ALFERSSEY)**  
 - Visionary in Agriculture × Blockchain  
 - Leads strategy and ecosystem development
 
@@ -20,3 +20,6 @@ Agro Predict is driven by a dedicated team of blockchain and agritech profession
 - Guides real-world market applications
 
 *(More team members to be added as the project scales)*
+
+
+**Name clarification:** AL AMEEN MUHAMMAD is the founder's name. **ALFERSSEY** is the founder's nickname/brand name. The public founder designation is **FOUNDER & CEO — AL AMEEN MUHAMMAD (ALFERSSEY)**.
