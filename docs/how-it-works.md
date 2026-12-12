@@ -7,12 +7,13 @@ Agro Predict is a decentralized prediction market that allows users to forecast 
 - Each market represents an agricultural event (e.g., rainfall, crop yield, commodity price).
 
 ## Step 2: User Participation
-- Users stake **APM tokens** to submit predictions.
+- Users connect an EVM wallet and participate in supported markets using the configured on-chain token and contract flow. The current application repository is configured for BNB Testnet; do not assume mainnet availability.
 - Users select outcomes for specific markets.
 
-## Step 3: Oracle Resolution
-- Trusted oracles provide real-world results.
-- Results are submitted on-chain and verified automatically.
+## Step 3: Evidence Review and Authorized Resolution
+- Real-world evidence and source data inform the market outcome.
+- AI may assist with analysis, but it does not decide or settle the market.
+- A permitted market resolver must submit the on-chain resolution transaction under the deployed contract's authorization rules.
 
 ## Step 4: Rewards Distribution
 - Users with accurate predictions receive **APM token payouts**.
@@ -27,3 +28,10 @@ Agro Predict is a decentralized prediction market that allows users to forecast 
 - Incentivized accuracy  
 - Immutable on-chain records  
 - Community-driven ecosystem
+
+
+## Current product behavior and boundaries
+
+The current application includes wallet/contract interaction, market discovery and creation flows, and backend services for authentication and agricultural commodity intelligence. Agricultural price information uses FAO GIEWS / FPMA data with FX conversion and source attribution. The BNB/USD quote path is separate. AI-generated information is advisory and cannot replace an authorized on-chain resolver.
+
+The steps above describe the intended user journey; availability of each market type, data provider and deployment must be checked against the current V4 implementation and its activation gates. Weather, satellite and generic oracle automation must not be represented as live unless separately verified.
