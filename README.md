@@ -52,7 +52,7 @@ This is the **Agro Predict Web Documentation** repository. It contains the full 
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/Saleemahhh1/Apm-documentation-.git
+git clone https://github.com/Saleemahhh1/Apm-document.git
 
 2. Install dependencies:
 
@@ -91,3 +91,8 @@ License
 MIT License
 
 ---# Apm-document
+
+
+## Project documentation accuracy
+
+The documentation describes both the original project vision and the current implementation. Where a section is marked as proposed, historical, pending verification or unavailable, do not present it as a live product capability. The current application is maintained in `Saleemahhh1/apm-agro-prediction-v4`; this repository is the separate Next.js documentation site. Founder identity: **AL AMEEN MUHAMMAD (ALFERSSEY)** — **FOUNDER & CEO**.
