@@ -1,22 +1,11 @@
-# Team
-
-Agro Predict is driven by a dedicated team of blockchain and agritech professionals.
+# APM-Agro Team
 
 ## Founder & CEO
-**Alferssey Crypto**  
-- Visionary in Agriculture × Blockchain  
-- Leads strategy and ecosystem development
 
-## Web3 Architect
-- Designs smart contract infrastructure  
-- Ensures scalability and security
+**Alferssey Crypto**
 
-## Smart Contract Engineer
-- Writes and audits contracts  
-- Integrates tokenomics and staking logic
+The founder leads the APM-Agro product vision and project direction.
 
-## Agritech Advisor
-- Provides domain knowledge on agriculture and commodities  
-- Guides real-world market applications
+## Team disclosure
 
-*(More team members to be added as the project scales)*
+Additional team members, advisors, professional credentials and role assignments will be listed here only when their identities and participation are confirmed and approved for publication. Earlier drafts included generic role descriptions; those should not be read as confirmation that specific individuals currently hold those positions.
