@@ -2,7 +2,7 @@
 ## AGRO PREDICT – DECENTRALIZED AGRO-PREDICTION MARKET
 
 ### Version 1.2  
-Prepared by **Alferssey Crypto** (Founder & CEO)
+Prepared by **AL AMEEN MUHAMMAD (ALFERSSEY)** (Founder & CEO)
 
 ---
 
@@ -198,3 +198,14 @@ Agro Predict targets a multi-trillion-dollar agricultural sector.
 # 11. Conclusion
 
 Agro Predict merges **Agriculture × Blockchain × AI × Data Intelligence** to create the future of decentralized agricultural forecasting.
+
+
+# 12. Current Implementation and Disclosure Status
+
+The current APM application is maintained in the V4 repository. Its application frontend uses React, Vite, ethers.js 6 and React Router; the separate documentation website uses Next.js. The application repository documents BNB Testnet as its current configured network. A repository migration to V4 is not the same as a production deployment or mainnet launch.
+
+The current agricultural commodity-price intelligence path uses FAO GIEWS / FPMA observations with FX conversion and source attribution. BNB/USD pricing is handled separately. The AI Assistant is an advisory capability and must not autonomously resolve or settle markets. Market outcomes require an authorized on-chain resolution transaction under the deployed contract's actual permissions.
+
+Weather-oracle feeds, satellite-data integrations, IPFS/Arweave storage and community governance are not confirmed as live integrations in the current application. Live futures-provider trading is also not active: the code-level Barchart adapter does not establish provider entitlement, public-display rights, exact contract mappings, trusted exchange calendars or settlement finality.
+
+Token supply, allocations and vesting schedules in this Version 1.2 whitepaper are historical draft figures. The current documentation and separate contract source contain conflicting figures and must be reconciled against the exact deployed contract before these numbers are used for investment, listing or public marketing statements.
