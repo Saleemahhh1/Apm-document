@@ -1,110 +1,38 @@
-# Vesting Schedule
+# APM Token Vesting and Liquidity Locks
 
-The Agro Prediction Market (APM) tokenomics model uses a transparent, on-chain vesting mechanism to ensure fairness, sustainability, and long-term alignment among all ecosystem participants.
+## 1. Purpose
 
-Below is the complete breakdown of how each allocation vests, why it exists, and how it supports ecosystem growth.
+Vesting and liquidity locks are intended to support transparent allocation, long-term alignment and responsible token distribution. The actual enforceable schedule is the schedule stored in the deployed VestingManager or LiquidityLocker contract.
 
----
+## 2. Current allocation model
 
-## 📌 Public Sale / IDO — 20%
+| Allocation | Percentage |
+| --- | ---: |
+| Public Sale / IDO | 20% |
+| Team | 12% |
+| Liquidity | 10% |
+| Treasury | 23% |
+| Ecosystem | 25% |
+| Partnerships | 10% |
+| **Total** | **100%** |
 
-| Detail | Schedule |
-|-------|----------|
-| TGE Unlock | ***100%** |
-| Cliff | None |
-| Vesting | **6 months linear** |
+These percentages describe the current project allocation model. They do not independently establish a vesting start time, cliff, unlock percentage or release interval.
 
-Designed to give early users fair distribution while preventing early dumping.
+## 3. Schedule verification
 
----
+Older drafts of this document contained conflicting schedules for team, treasury, partnerships and liquidity. Those figures are not treated as authoritative here.
 
-## 👥 Team — 12%
+Before publishing a specific cliff, TGE unlock, linear vesting period or liquidity-lock duration, verify it from:
+1. The exact deployed VestingManager/LiquidityLocker address and chain.
+2. The contract's stored allocation and schedule values.
+3. The beneficiary/allocation records.
+4. On-chain release and withdrawal events.
+5. The relevant source/artifact and deployed bytecode.
 
-| Detail | Schedule |
-|-------|----------|
-| TGE Unlock | **0%** |
-| Cliff | **3 months** |
-| Vesting | **6 months linear** |
+## 4. Transparency requirements
 
-Ensures team commitment, long-term alignment, and investor protection.
+A public vesting record should identify allocation category, beneficiary or wallet (where disclosure is approved), total allocation, released amount, remaining amount, start timestamp, cliff, vesting duration, next unlock and source transaction/event.
 
----
+## 5. Important limitation
 
-## 🏦 Treasury — 13%
-
-| Detail | Schedule |
-|-------|----------|
-| TGE Unlock | **10%** |
-| Cliff | None |
-| Vesting | ** 6 months linear** |
-
-Used for operations, audits, grants, and future development.
-
----
-
-## 🤝 Partnerships — 10%
-
-| Detail | Schedule |
-|-------|----------|
-| TGE Unlock | 0% |
-| Cliff | **3 months** |
-| Vesting | **6 months linear** |
-
-Ensures genuine value from partners before tokens unlock.
-
----
-
-## 🌱 Ecosystem Incentives — 35%
-
-| Detail | Schedule |
-|-------|----------|
-| TGE Unlock | **0%** |
-| Cliff | None |
-| Vesting | **36–48 months emission model** |
-
-Used for:
-- staking rewards  
-- user incentives  
-- validator rewards  
-- contributor bonuses  
-- developer / community grants  
-
----
-
-## 💧 Liquidity — 10%
-
-| Detail | Schedule |
-|-------|----------|
-| TGE Unlock | **100%** (LP creation) |
-| LP Lock | **6 months** |
-| Vesting | None |
-
-Ensures strong market stability and trust.
-
----
-
-## 🔐 Security & Transparency
-
-All vesting is handled via:
-- on-chain smart contracts  
-- multi-sig controlled wallets  
-- immutable release schedules  
-
-This guarantees zero manual interference and protects long-term value.
-
----
-
-## 🧩 Summary Table
-
-| Allocation | % | TGE | Cliff | Vesting | Notes |
-|-----------|----|-----|-------|---------|-------|
-| Public Sale | 20% | 100% | None | 6m linear | Fair distribution |
-| Team | 12% | 0% | 12m | 24m linear | Long-term alignment |
-| Treasury | 13% | 10% | None | 36m linear | Operational growth |
-| Partnerships | 10% | 0% | 3–6m | 12m linear | Strategic value |
-| Ecosystem | 35% | 0% | None | 36–48m | Rewards & incentives |
-| Liquidity | 10% | 100% | 12m LP lock | None | Stability |
-
----
-
-APM’s vesting model ensures the ecosystem grows sustainably, securely, and transparently, while protecting users and investors.
+A Markdown schedule cannot lock tokens. Only the correctly deployed and configured contract can enforce on-chain vesting or liquidity locks. Do not describe tokens as locked or vested without checking the actual contract state.
