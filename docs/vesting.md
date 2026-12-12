@@ -108,3 +108,10 @@ This guarantees zero manual interference and protects long-term value.
 ---
 
 APM’s vesting model ensures the ecosystem grows sustainably, securely, and transparently, while protecting users and investors.
+
+
+## Implementation and schedule verification note
+
+The schedules and summary table above contain internal inconsistencies (including different team/treasury/partnership cliffs and durations). They are therefore historical planning text, not a verified statement of the current deployed vesting schedule.
+
+The separate Solidity source currently available in `Apm-hardhat-contract` defines a `VestingManager` with a cumulative team vesting cap of 25,000,000 APM (5% of that source's 500,000,000 APM maximum supply). Its `createVesting` function accepts owner-supplied start, cliff and total duration values; the source comment gives a 12-month cliff and 36-month total duration as an example, not a universal enforced schedule. The exact deployed contract/version, token supply and beneficiary schedules must be verified on the target chain before publishing any individual vesting claim.
