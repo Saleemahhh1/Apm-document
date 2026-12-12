@@ -38,6 +38,7 @@ Core principles:
 - [Security and privacy](docs/security-and-privacy.md)
 - [Contracts and deployment](docs/contracts-and-deployment.md)
 - [Production readiness and roadmap](docs/production-readiness.md)
+- [V4 documentation alignment notes](docs/v4-alignment-notes.md)
 - [FAQ](docs/faq.md)
 - [Tokenomics](docs/tokenomics.md)
 - [Vesting](docs/vesting.md)
