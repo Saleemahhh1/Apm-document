@@ -1,200 +1,157 @@
-# 📘 FULL WHITEPAPER
-## AGRO PREDICT – DECENTRALIZED AGRO-PREDICTION MARKET
+# APM-Agro Prediction Market — Whitepaper
 
-### Version 1.2  
-Prepared by **Alferssey Crypto** (Founder & CEO)
+**Version:** 2.0 — V4-aligned documentation edition  
+**Slogan:** Turning Local Insights into Global Intelligence
 
----
+## 1. Executive Summary
 
-# 1. Executive Summary
+Agricultural producers and market participants make decisions in conditions of uncertainty: commodity prices change, weather affects production, supply chains shift and reliable information may be difficult to interpret locally.
 
-Agriculture in emerging markets suffers from unpredictable weather, unstable commodity pricing, and limited access to data-driven insights.
+APM-Agro is an agriculture-focused prediction-market platform designed to connect local insight with attributable information and transparent blockchain-based participation. It aims to support forecasting and information discovery through clearly defined markets, agricultural commodity intelligence and an AI research assistant.
 
-**Agro Predict** solves this through a **decentralized prediction market** that enables users to forecast agricultural outcomes and earn rewards for accurate predictions.
+APM is not presented as an autonomous oracle or an AI-controlled financial system. Market outcomes are reviewed and finalized by the authorized Factory Owner. AI assists with research but cannot settle a market or move funds.
 
-Using blockchain, oracle systems, and community intelligence, Agro Predict builds a transparent forecasting ecosystem that empowers farmers, traders, agritech innovators, and investors.
+## 2. Problem
 
----
+### 2.1 Agricultural uncertainty
+Farmers, traders and agribusinesses face uncertainty in crop and commodity outcomes, seasonal conditions and market information.
 
-# 2. Problem Statement
+### 2.2 Fragmented information
+Useful local knowledge and official public data may be distributed across different sources, units, currencies and reporting periods.
 
-## 2.1 Market Uncertainty
-Farmers and traders face unpredictable price changes, poor yield forecasting, and unreliable seasonal predictions.
+### 2.3 Trust and accountability
+Users need clear market definitions, traceable evidence and transparent rules for determining outcomes and claiming payouts.
 
-## 2.2 Climate & Weather Instability
-Weather data is often inaccurate or inaccessible.
+## 3. APM approach
 
-## 2.3 Lack of Trust & Transparency
-Centralized systems are vulnerable to manipulation and unreliable data access.
+APM-Agro combines:
+- Agriculture-focused prediction markets.
+- Traceable agricultural commodity information.
+- FX provenance when source observations require currency conversion.
+- Wallet-based participation and on-chain market records.
+- AI-assisted research, evidence comparison and explanation.
+- Human review and explicit Factory Owner-controlled resolution.
 
-## 2.4 No Incentive for Accurate Information  
-Traditional data systems do not reward users for contributing knowledge.
+The platform's slogan, “Turning Local Insights into Global Intelligence,” describes the goal of organizing local information and connecting it to broader, verifiable context.
 
-**Agro Predict solves these by bringing transparency, incentives, and decentralization.**
+## 4. Product scope
 
----
+The core product is agriculture-focused. Potential market subjects include agricultural commodity outcomes, crop-related events and other clearly defined agricultural questions that have reliable evidence and an approved resolution methodology.
 
-# 3. Agro Predict Solution
+The platform must not create generic crypto-price prediction examples and present them as agricultural functionality. BNB/USD is a separate platform utility quote and is not an agricultural commodity benchmark.
 
-Agro Predict uses blockchain prediction markets to forecast:
+A separately documented Phase 4 research track examines selected exchange-traded futures as a restricted expansion. It remains gated and must not be represented as active or generally available trading.
 
-- Commodity price movements  
-- Weather changes (rainfall, temperature, drought risk)  
-- Pest outbreaks  
-- Seasonal yield performance  
-- Supply & demand fluctuations  
+## 5. Data principles
 
-Users stake **APM tokens**, submit predictions, and earn rewards for accuracy.
+### 5.1 Agricultural commodity information
+FAO GIEWS / FPMA is the preferred source where it provides the relevant commodity, geography and observation. Every displayed observation should preserve source identity, commodity, market/country/region, observation date, publication/retrieval timestamp, source currency and unit.
 
-### Core Benefits
-✔ Transparent forecasting  
-✔ Incentivized data accuracy  
-✔ Blockchain-backed immutability  
-✔ Community governance  
-✔ Real-world agricultural impact  
+### 5.2 Currency conversion
+If conversion is required, preserve the original source value and currency together with the FX source, rate, rate timestamp and converted value. Never silently substitute a missing currency or invent an FX rate.
 
----
+### 5.3 Data quality
+If a value is missing, stale, future-dated, malformed, mismatched or otherwise unreliable, the system should report the limitation and restrict the affected prediction where necessary. A fabricated value is never an acceptable fallback.
 
-# 4. Platform Architecture
+### 5.4 BNB and APM token pricing
+BNB/USD is a separate platform/token-price service. APM's own market price should remain unavailable unless an independently verifiable public listing or approved source exists.
 
-## 4.1 Smart Contracts
-- **MarketFactory.sol** – deploys new markets  
-- **PredictionMarket.sol** – logic for predictions, staking, rewards  
-- **APMToken.sol** – native utility token
-- **VestingManager.sol** - included for 6 month to 12 months
-- **liquiditylocker.sol** - LP liquidity locked
+## 6. How the market lifecycle works
 
-## 4.2 Frontend
-- React + Next.js  
-- MetaMask & WalletConnect  
+1. **Market definition:** an approved creator creates a clearly defined market through the configured Factory.
+2. **Participation:** users connect a supported wallet and choose an outcome, then stake under the contract's rules.
+3. **Cutoff:** new staking closes at the immutable deadline or after a confirmed contract-enforced pause where supported.
+4. **Research:** AI and human reviewers gather and assess evidence.
+5. **Recommendation:** AI may present a reasoned recommendation with source attribution and uncertainty.
+6. **Owner decision:** the Factory Owner reviews the evidence. If the recommendation is rejected, the case returns for further research; no result is applied.
+7. **Resolution:** only the Factory Owner may approve and submit the final on-chain result under current product policy.
+8. **Claims:** participants claim their own positions after valid on-chain resolution, according to the deployed contract.
 
-## 4.3 Oracles
-- Weather oracles  
-- Commodity price feeds  
-- AI datasets  
-- Satellite data providers  
+## 7. Governance and role separation
 
-## 4.4 Decentralized Storage
-- IPFS / Arweave  
+### Factory Owner
+The Factory Owner is the sole intended final resolver. The owner must review evidence and use the authorized wallet to submit the resolution transaction.
 
-## 4.5 Backend Indexer
-- Event listener  
-- Market resolver  
-- Query optimizer  
+### Market creator
+A creator may create a market and provide evidence but cannot resolve it merely because they created it.
 
----
+### Participants
+Participants predict/stake and claim after resolution. They do not control market outcomes or privileged settings.
 
-# 5. How It Works
+### AI Assistant
+AI is a research and explanation tool. It cannot resolve, sign, broadcast transactions, claim, transfer funds, change permissions or resume markets.
 
-### Step 1 — Market Creation  
-Admin or verified creators deploy prediction markets.
+### Keeper
+If a Keeper is separately deployed and activated, its role is pause-only within explicit authorization. It cannot resume, resolve or move funds. The Factory Owner controls resume.
 
-### Step 2 — User Participation  
-Users stake APM tokens and choose an outcome.
+**Enforcement note:** frontend visibility and backend policy are not sufficient. The actual deployed Factory bytecode must enforce owner-only resolution. A source correction does not modify an already deployed immutable contract.
 
-### Step 3 — Oracle Resolution  
-Trusted oracles provide final real-world results.
+## 8. Smart-contract and application architecture
 
-### Step 4 — Rewards  
-Correct predictors receive APM token payouts.
+The current V4 application uses a React/Vite frontend, an Express backend and MongoDB. It connects to EVM wallets and the documented BNB Testnet contract configuration.
 
----
+The contract system includes the APM token, Market Factory, PredictionMarket, VestingManager and LiquidityLocker components. The exact contract version, ABI, address, owner and runtime bytecode must be verified for each network.
 
-# 6. Tokenomics (APM Token)
+An ABI file is an interface description, not proof that a deployed address implements it. A source-code change, build artifact and deployed contract are separate evidence items.
 
-## 6.1 Utility
-APM is used for:
-- Market participation  
-- Staking  
-- Governance  
-- Rewards  
-- Liquidity operations  
+## 9. AI Assistant operating model
 
-## 6.2 Distribution
+The AI Assistant should:
+- Identify the exact market question and evidence requirements.
+- Gather relevant sources and preserve timestamps and methodology.
+- Compare conflicting observations and explain uncertainty.
+- Distinguish facts, calculations, assumptions and model interpretation.
+- Submit a recommendation for Factory Owner review.
+- If rejected, return the case to research and produce a new recommendation.
 
-| Sector               | %   |
-|----------------------|-----|
-| Public Sale / IDO    | 20% |
-| Ecosystem Incentives | 35% |
-| Team                 | 12% |
-| Liquidity            | 10% |
-| Treasury             | 13% |
-| Partnerships         | 10%  |
+It must never fabricate a source or outcome, make a final owner decision, or submit a transaction. Production readiness requires a verified provider configuration, secure data handling, safety testing and a complete human-review workflow.
 
-## 6.3 Supply Governance  
-The community controls:
-- Market approvals  
-- Oracle integrations  
-- Treasury allocations  
+## 10. Tokenomics
 
----
+The current documented allocation model is:
 
-# 7. Real Use Cases
+| Allocation | Share |
+| --- | ---: |
+| Public Sale / IDO | 20% |
+| Team | 12% |
+| Liquidity | 10% |
+| Treasury | 23% |
+| Ecosystem | 25% |
+| Partnerships | 10% |
+| **Total** | **100%** |
 
-### Farmers  
-- Predict rainfall  
-- Determine planting periods  
-- Manage crop risk  
+The project token model records a maximum supply of 1,000,000,000 APM, subject to verification against the authoritative deployed token contract. Actual token utility, balances, vesting and liquidity locks must be checked on-chain. This paper does not assert that governance voting or a particular vesting schedule is live unless the relevant contract proves it.
 
-### Commodity Traders  
-- Forecast price trends  
-- Predict seasonal changes  
+## 11. Security and user-fund principles
 
-### Government & NGOs  
-- Food security planning  
+- Contract authorization is authoritative for privileged actions.
+- Claims are user-initiated and subject to contract conditions.
+- A frontend message is not proof of a successful payment.
+- A provider outage or disputed reference does not automatically create a refund right.
+- Existing deployed contracts must not be silently replaced or overwritten.
+- Credentials and signing keys must remain server-side and under an approved custody model.
+- Fail closed when source data, market identity or chain state cannot be verified.
 
-### Agritech Startups  
-- Build apps using Agro Predict’s open data  
+## 12. Phase 4 futures research — not active trading
 
----
+The Phase 4 documents describe a separate restricted research track covering selected Gold, Silver, Brent and WTI futures. It is not part of the currently active agriculture-market promise and is not approved for live trading.
 
-# 8. Competitive Advantage
+Activation blockers include provider subscription and written data rights, authenticated official exchange calendars, exact frozen contract-month mapping, expiry-risk policy, official settlement finality/correction semantics, unavailable-reference/refund rules, evidence retention, production Keeper operations and live-chain verification.
 
-### Decentralized & Immutable  
-No single point of failure.
+The safe current status is a read-only, unavailable and non-tradable catalog until all gates and separate owner approvals are complete.
 
-### Incentive-Driven Accuracy  
-Correct predictions are rewarded.
+## 13. Roadmap direction
 
-### Real Industry Impact  
-Agro Predict targets a multi-trillion-dollar agricultural sector.
+1. Preserve and harden the V4 agriculture-focused application.
+2. Verify contracts, wallet flows, authentication, data provenance and claims.
+3. Complete the AI research/rejection/re-research/owner-approval workflow.
+4. Close security, operational, monitoring and production-readiness requirements.
+5. Evaluate separately gated expansions only after data rights, contracts, risk policies and owner approval.
 
----
+Mainnet launch, additional chains, autonomous oracles, satellite-data integrations and mobile applications are future possibilities—not claims of current availability.
 
-# 9. Roadmap
+## 14. Documentation and status discipline
 
-## Phase 1  
-- Smart contract development  
-- Alpha testnet  
+Every capability should be labelled as designed, implemented, unit-tested, CI-verified, integration-tested, live-verified or production-ready. A successful CI run proves only the checks included in that run. It does not prove live provider access, legal rights, deployed bytecode identity, production database recovery or market readiness.
 
-## Phase 2 (Seedify Hackathon)  
-- Project screening  
-- Jury evaluation  
-- Community voting  
-
-## Phase 3  
-- Mainnet launch  
-- Oracle integration  
-- Mobile app MVP  
-
-## Phase 4  
-- Multi-chain expansion  
-- AI-driven modeling  
-- Global scaling  
-
----
-
-# 10. Team
-
-### Founder & CEO — Alferssey Crypto  
-- Web3 Architect  
-- Smart Contract Engineer  
-- Agritech Visionary  
-
-(More team members to be added.)
-
----
-
-# 11. Conclusion
-
-Agro Predict merges **Agriculture × Blockchain × AI × Data Intelligence** to create the future of decentralized agricultural forecasting.
+The V4 application repository is the source of truth for current application implementation. Historical V3 documents are retained only as project history.
