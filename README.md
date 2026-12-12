@@ -1,93 +1,64 @@
-# APM Docs (Next.js + Tailwind)
+# APM-Agro Documentation
 
-This is the **Agro Predict Web Documentation** repository. It contains the full whitepaper, one-pager, and developer docs built with Next.js and Tailwind CSS.
+This repository contains the public-facing product documentation, whitepaper and technical reference material for **APM-Agro Prediction Market**.
 
-## Features
-- Full **Whitepaper** & **One-Pager** integration
-- Developer-focused documentation pages
-- Responsive **Sidebar Navigation**
-- Dark theme with **Green & Gold accents**
-- Markdown-driven content for easy editing
+**Product slogan:** Turning Local Insights into Global Intelligence.
 
-## Folder Structure
+## Source-of-truth repositories
 
-/apm-docs
-│
-├── package.json
-├── postcss.config.js
-├── tailwind.config.js
-├── README.md
-│
-├── styles/
-│   └── globals.css
-│
-├── components/
-│   ├── Layout.js
-│   └── Sidebar.js
-│
-├── pages/
-│   ├── _app.js
-│   ├── index.js
-│   │
-│   └── docs/
-│       ├── architecture.js
-│       ├── how-it-works.js
-│       ├── tokenomics.js
-│       ├── roadmap.js
-│       ├── team.js
-│       └── faq.js
-│
-└── docs/
-    ├── introduction.md
-    ├── architecture.md
-    ├── faq.md
-    ├── team.md
-    ├── roadmap.md
-    ├── tokenomic.md
-    ├── whitepaper.md
-    ├── one-pager.md
-    └── how-it-works.md
+- **V4 application:** https://github.com/Saleemahhh1/apm-agro-prediction-v4
+- **Solidity contracts:** https://github.com/Saleemahhh1/Apm-hardhat-contract
+- **Documentation:** https://github.com/Saleemahhh1/Apm-document
 
-## Getting Started
+The V4 application repository is the source of truth for the current application. Older V3 material is historical only and must not be described as the current V4 implementation or deployment.
 
-1. Clone this repository:
-```bash
-git clone https://github.com/Saleemahhh1/Apm-documentation-.git
+## Product definition
 
-2. Install dependencies:
+APM-Agro is an agriculture-focused prediction-market platform. It aims to help participants use local knowledge and attributable agricultural information to forecast defined outcomes. The platform combines blockchain-based market records, agricultural commodity intelligence and an AI research assistant.
 
+Core principles:
+- Agriculture is the primary market domain.
+- FAO GIEWS / FPMA is the preferred agricultural commodity-price source where applicable; FX conversions must preserve source and rate provenance.
+- BNB/USD is a separate platform utility quote, not an agricultural benchmark.
+- AI researches and recommends; it never resolves a market or submits a transaction.
+- Only the Factory Owner may approve and finalize a market result under current governance.
+- Participants claim after a valid on-chain resolution, according to the deployed contract.
+- A source-code change does not update an already deployed immutable contract.
 
+## Documentation contents
 
-npm install
+- [Whitepaper](docs/whitepaper.md)
+- [One-pager](docs/one-pager.md)
+- [Introduction](docs/introduction.md)
+- [How it works](docs/how-it-works.md)
+- [Architecture](docs/architecture.md)
+- [Governance and authority](docs/governance.md)
+- [AI Assistant policy](docs/ai-assistant.md)
+- [Market lifecycle and user funds](docs/market-lifecycle.md)
+- [Security and privacy](docs/security-and-privacy.md)
+- [Contracts and deployment](docs/contracts-and-deployment.md)
+- [Production readiness and roadmap](docs/production-readiness.md)
+- [FAQ](docs/faq.md)
+- [Tokenomics](docs/tokenomics.md)
+- [Vesting](docs/vesting.md)
+- [Roadmap](docs/roadmap.md)
+- [Team](docs/team.md)
 
-3. Run locally:
+## Technology overview
 
+The V4 application uses React/Vite, ethers.js, an Express backend and MongoDB. Wallet and contract interactions target the configured BNB Testnet environment. Email account workflows are backend-mediated. Specific integration status and production gates are described in the technical documents; this repository does not claim every planned integration is live.
 
+## Local documentation site
 
-npm run dev
+This repository includes a Next.js/Tailwind documentation site. Markdown source files live in `docs/`. Existing site pages may use page wrappers and sidebar entries to render Markdown. This documentation update changes Markdown files only; it does not modify JavaScript/React page wrappers, sidebar code, package files or deployment configuration. Newly added Markdown files may therefore require a separate, explicitly authorized site-navigation/code update before they appear as navigable pages in the website.
 
-4. Open http://localhost:3000 in your browser.
+## Contributing
 
+- Keep product claims aligned with the V4 source-of-truth repository and verified contract behavior.
+- Distinguish planned, designed, implemented, tested, live-verified and production-ready features.
+- Never publish secrets, private keys, seed phrases, credentials or personal account data.
+- Do not claim oracle automation, autonomous resolution, governance voting or refunds unless the current deployed implementation supports them.
+- Update the relevant Markdown and the documentation index together when product policy changes.
 
-
-Deployment
-
-Connect repository to Vercel.
-
-Push changes; Vercel will automatically deploy the site.
-
-
-Contributing
-
-Add or update markdown files in /docs for content changes.
-
-Use /pages/docs/*.js wrappers for rendering new markdown files.
-
-Update Sidebar.js if you add new pages.
-
-
-License
-
-MIT License
-
----# Apm-document
+---
+Documentation is descriptive. It does not authorize contract deployment, production configuration changes or live transactions.
