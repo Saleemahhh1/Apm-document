@@ -29,3 +29,8 @@ Follow official channels, check the web documentation, and subscribe to newslett
 - Futures/provider features must not be presented as tradable: the Barchart adapter is code-level only and the required account rights, exact contract mappings and trusted exchange-calendar integration remain outstanding.
 - IPFS/Arweave storage and community governance are not confirmed as implemented in the current application.
 - Security is an ongoing engineering process. Do not state that the platform has completed an independent security audit unless a formal audit report is available.
+
+
+## Market-resolution authorization check
+
+The separate Solidity source currently inspected authorizes either the individual market owner (the creator in the inspected factory flow) or the factory owner to resolve a market. This is broader than the product policy that market resolution should remain with the authorized APM administrator/owner. The exact V4 deployed contract and its permissions must be verified and this policy mismatch resolved before public documentation claims that only the administrator can resolve markets. AI does not have settlement authority.
