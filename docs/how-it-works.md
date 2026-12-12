@@ -35,3 +35,8 @@ Agro Predict is a decentralized prediction market that allows users to forecast 
 The current application includes wallet/contract interaction, market discovery and creation flows, and backend services for authentication and agricultural commodity intelligence. Agricultural price information uses FAO GIEWS / FPMA data with FX conversion and source attribution. The BNB/USD quote path is separate. AI-generated information is advisory and cannot replace an authorized on-chain resolver.
 
 The steps above describe the intended user journey; availability of each market type, data provider and deployment must be checked against the current V4 implementation and its activation gates. Weather, satellite and generic oracle automation must not be represented as live unless separately verified.
+
+
+## Market-resolution authorization check
+
+The separate Solidity source currently inspected authorizes either the individual market owner (the creator in the inspected factory flow) or the factory owner to resolve a market. This is broader than the product policy that market resolution should remain with the authorized APM administrator/owner. The exact V4 deployed contract and its permissions must be verified and this policy mismatch resolved before public documentation claims that only the administrator can resolve markets. AI does not have settlement authority.
