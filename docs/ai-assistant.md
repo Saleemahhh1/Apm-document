@@ -44,3 +44,12 @@ AI must not:
 If the model provider is unavailable or reliable evidence is insufficient, the assistant must say so. Do not fabricate a response to make a market appear ready. Never send private keys, passwords, seed phrases, session cookies or API secrets to an AI provider.
 
 The existence of AI code or an interface does not prove that a production model provider or the complete owner-review workflow is configured.
+
+
+## 6. Multi-provider evidence and participant submissions
+
+For each market, AI should check all relevant, available and legally permitted providers that match the market's published resolution criteria. It must preserve provider, observation/publication/retrieval timestamps, geography, currency, unit, periodicity and methodology. FAO GIEWS/FPMA observations, World Bank Pink Sheet monthly benchmarks, World Bank RTFP monthly market-level estimates, and FEWS NET/WFP market-monitoring information are different evidence types and must not be treated as interchangeable. Do not present monthly benchmarks or modelled estimates as daily official settlements. Disclose disagreement and limitations; do not invent consensus. AMIS remains excluded until written permission is received.
+
+User evidence submissions are accepted only before the published evidence-submission deadline. They are not votes and do not automatically initiate AI research. When the Factory Owner rejects a recommendation and requests more research, preserve the previous dossier and create a new version. After final resolution, no further arguments, opinions or evidence submissions are accepted under the current product decision.
+
+This is a policy specification, not proof that multi-provider research or user evidence submission is live.
