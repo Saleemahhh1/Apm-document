@@ -11,6 +11,7 @@ const documents = [
   { href: '/docs/governance', title: 'Governance & Authority', description: 'Factory Owner, creator, participant and AI responsibilities.' },
   { href: '/docs/ai-assistant', title: 'AI Assistant Policy', description: 'Research-only AI boundaries and human decision authority.' },
   { href: '/docs/market-lifecycle', title: 'Market Lifecycle & Funds', description: 'Market states, resolution, claims and fund-handling principles.' },
+  { href: '/docs/market-resolution-center-and-account-security', title: 'Market Resolution Center & Account Security', description: 'Evidence deadlines, AI review history, owner-only resolution, notifications and optional biometric authentication.' },
   { href: '/docs/security-and-privacy', title: 'Security & Privacy', description: 'Security controls, privacy principles and incident response.' },
   { href: '/docs/contracts-and-deployment', title: 'Contracts & Deployment', description: 'Contract references, ABI checks and deployment verification.' },
   { href: '/docs/production-readiness', title: 'Production Readiness', description: 'Verification gates and outstanding production requirements.' },
