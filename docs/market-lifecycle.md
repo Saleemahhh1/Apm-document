@@ -33,3 +33,10 @@ Where Keeper is separately deployed, it may pause only within its authorized mar
 ## 8. Immutable history
 
 Do not silently mutate a market's question, outcomes, token, deadline, fee or settlement reference after creation. Corrections and disputes require an explicit auditable policy.
+
+
+## 9. Evidence-submission window
+
+The proposed Market Resolution Center provides a published evidence-submission deadline before final resolution. Users may submit supporting evidence before that cutoff, but cannot vote, trigger AI research or resolve the market. The deadline and timezone must be visible before submissions open. Submissions close at the deadline. AI rejection returns the case for further research with a new dossier version; previous evidence and rejection reasons remain auditable. After verified final resolution, the process closes and no new arguments, opinions or evidence submissions are accepted under the current product decision.
+
+This workflow is not verified as implemented in the current V4 application.

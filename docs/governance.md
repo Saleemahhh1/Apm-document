@@ -51,3 +51,14 @@ A UI permission check is not a security boundary. The actual deployed Factory mu
 ## 5. Change control
 
 Any change to resolution roles, Keeper permissions, fees, refunds, ownership or contract deployment requires a documented owner decision, contract review and tests.
+
+
+## 6. Evidence submissions and public transparency
+
+The proposed Market Resolution Center will allow users to inspect the evidence dossier, AI reasoning, review statuses and investigation history. Users may submit supporting evidence before the market's published evidence-submission deadline. This is evidence contribution only: it is not voting, does not trigger AI investigation and does not grant resolution permission. The deadline and timezone must be visible before submissions open; submissions close when it is reached.
+
+If the Factory Owner rejects an AI recommendation, the case returns for further research. A new dossier version must be created while prior evidence, recommendation and rejection reason remain in the audit history. Only the Factory Owner may make the final decision and submit the on-chain resolution.
+
+The proposed owner checkbox reads: “I confirm that the final market outcome has been verified against the published resolution criteria and supporting evidence.” It is an additional confirmation, not a substitute for contract-level authorization. After verified final resolution, the process closes under the current product decision; no further arguments, opinions, evidence submissions or votes are accepted. No appeal or reopening mechanism is approved.
+
+These are documented policy requirements, not evidence that the interface or workflow is implemented.

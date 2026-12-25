@@ -31,3 +31,10 @@ Provider failures, stale data or conflicting sources must fail closed where they
 ## 7. Incident records
 
 An incident report should capture UTC discovery time, affected service/market/chain, evidence, user impact, containment, recovery, transaction references, root cause and corrective action. Do not include credentials or unnecessary personal data.
+
+
+## 8. Optional biometric authentication
+
+Biometric unlock is optional. Where supported, use WebAuthn/passkeys or a platform authenticator so fingerprint/face verification occurs on the user's device. APM must not collect or store biometric images or templates; it should store only public-key credential material and necessary metadata. Support varies by device, browser and secure-context requirements. Email/password sign-in and account recovery remain available as fallback. Device revocation and reauthentication for sensitive actions are required design gates. Biometric unlock must not bypass backend authorization, wallet ownership or on-chain permissions.
+
+**Status:** future requirement; no passkey/WebAuthn flow was identified in the reviewed V4 authentication files. See [Market Resolution Center and Account Security Policy](market-resolution-center-and-account-security.md).

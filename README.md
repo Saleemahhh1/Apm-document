@@ -63,3 +63,10 @@ This repository includes a Next.js/Tailwind documentation site. Markdown source 
 
 ---
 Documentation is descriptive. It does not authorize contract deployment, production configuration changes or live transactions.
+
+
+## Market Resolution Center and account-security roadmap
+
+The proposed Market Resolution Center, evidence-submission deadline, public evidence history, owner confirmation, clickable commodity-price-to-prediction flow, event-driven notifications and optional biometric/passkey unlock are specified in [Market Resolution Center and Account Security Policy](docs/market-resolution-center-and-account-security.md).
+
+**Audit status: NOT IMPLEMENTED / NOT VERIFIED.** The V4 application currently labels Notifications & Alerts as “Coming soon”; the reviewed commodity-price cards are not click-to-create prediction controls; and the reviewed routes/authentication files do not show a separate Create New Prediction dashboard or passkey/WebAuthn flow. These documents record future requirements only, not current capabilities.

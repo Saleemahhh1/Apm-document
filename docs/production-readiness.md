@@ -51,3 +51,16 @@ Futures research is a separate restricted track. Keep the catalog read-only, una
 - **Production-ready:** technical, legal, operational and owner gates are all closed.
 
 Do not describe a feature as complete based on documentation or CI alone.
+
+
+## 7. Additional product-feature gates (not yet verified)
+
+The following remain future requirements and must not be described as live until separately implemented and verified:
+- [ ] Market Resolution Center with public evidence visibility, user evidence submission before a published deadline, versioned investigation history and Factory Owner-only final resolution.
+- [ ] Exact evidence deadline and timezone displayed before submissions open; no post-resolution arguments or submissions under the current policy.
+- [ ] Clickable eligible commodity observations opening a separate Create New Prediction dashboard with source context prefilled and user confirmation required before market creation.
+- [ ] Real event-driven notifications with provenance, deduplication, read/unread state, preferences and failure handling. The current UI says “Coming soon”.
+- [ ] Optional WebAuthn/passkey or platform-authenticator unlock, device revocation, secure fallback/recovery and reauthentication for sensitive actions. Biometric templates must remain on the user's device; APM must not collect or store them.
+- [ ] Mobile/browser compatibility, security review, abuse controls, accessibility and end-to-end tests for each feature.
+
+Documentation does not close these gates. No mock alerts, fabricated evidence or simulated biometric success may be used as proof.

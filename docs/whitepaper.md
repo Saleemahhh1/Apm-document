@@ -155,3 +155,10 @@ Mainnet launch, additional chains, autonomous oracles, satellite-data integratio
 Every capability should be labelled as designed, implemented, unit-tested, CI-verified, integration-tested, live-verified or production-ready. A successful CI run proves only the checks included in that run. It does not prove live provider access, legal rights, deployed bytecode identity, production database recovery or market readiness.
 
 The V4 application repository is the source of truth for current application implementation. Historical V3 documents are retained only as project history.
+
+
+## 13. Audited future product requirements — not live
+
+APM's future governance design includes a public Market Resolution Center. Participants may submit supporting evidence before a published evidence deadline, but they do not vote, trigger AI investigations or resolve markets. The Factory Owner reviews the AI dossier, may reject it and request further research, and alone submits the final on-chain resolution. Rejected dossiers and subsequent investigations should remain versioned and auditable. After final resolution, the current product decision closes the process to further arguments, opinions and evidence submissions.
+
+The product roadmap also proposes clickable commodity-price observations that open a separate Create New Prediction dashboard, real event-driven notifications, and optional device-authenticator/passkey unlock. Biometric verification must remain on the user's device; APM must not collect or store biometric templates. These are roadmap requirements only. The reviewed V4 application has not been verified to implement these features, and this whitepaper does not claim they are live.
