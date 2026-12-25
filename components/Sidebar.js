@@ -10,6 +10,7 @@ export default function Sidebar() {
     { href: '/docs/governance', label: 'Governance & Authority' },
     { href: '/docs/ai-assistant', label: 'AI Assistant' },
     { href: '/docs/market-lifecycle', label: 'Market Lifecycle & Funds' },
+    { href: '/docs/market-resolution-center-and-account-security', label: 'Market Resolution Center & Account Security' },
     { href: '/docs/security-and-privacy', label: 'Security & Privacy' },
     { href: '/docs/contracts-and-deployment', label: 'Contracts & Deployment' },
     { href: '/docs/production-readiness', label: 'Production Readiness' },

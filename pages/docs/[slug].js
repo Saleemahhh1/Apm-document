@@ -12,7 +12,8 @@ const publishedDocs = [
   'security-and-privacy',
   'contracts-and-deployment',
   'production-readiness',
-  'v4-alignment-notes'
+  'v4-alignment-notes',
+  'market-resolution-center-and-account-security'
 ]
 
 export default function DocumentationPage({ source, title }) {
